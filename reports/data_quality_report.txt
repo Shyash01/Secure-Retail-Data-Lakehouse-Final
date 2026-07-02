@@ -1,0 +1,15 @@
+DATA QUALITY REPORT
+==================================================
+Generated On : 2026-07-02 17:21:06.538078
+
+CUSTOMERS
+Records : 750
+Missing Values : 0
+Duplicate Customer IDs : 0
+
+TRANSACTIONS
+Records : 8000
+Missing Values : 8894
+Duplicate Transaction IDs : 0
+
+Overall Status : PASS
